@@ -79,5 +79,4 @@ jobs:
        with:
          context: 
          push: true
-         tags: pusha15/cicd-demo-attendance:v1
-         
+         tags: pusha15/cicd-demo
